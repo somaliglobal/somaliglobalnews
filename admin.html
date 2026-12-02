@@ -486,72 +486,43 @@
         }
 
         // Helper: Keep sitemap.xml synced with homepage + all active share/<id>.html pages
-        async function updateSitemapXml(activeArticles, authHeader) {
-            var today = new Date().toISOString().split('T')[0];
-            var urlsXml =
-                '  <url>\n' +
-                '    <loc>' + SITE_ORIGIN + '/</loc>\n' +
-                '    <lastmod>' + today + '</lastmod>\n' +
-                '    <changefreq>hourly</changefreq>\n' +
-                '    <priority>1.0</priority>\n' +
-                '  </url>\n';
+       async function updateSitemap(allArticles, githubHeaders, repoPath) {
+    const today = new Date().toISOString().split('T')[0];
+    const urlEntries = [
+        `  <url>\n    <loc>https://somaliglobalnews.com/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>`
+    ];
 
-            for (var i = 0; i < activeArticles.length; i++) {
-                var art = activeArticles[i];
-                if (!art || !art.id) continue;
-                var safeId = String(art.id).replace(/[^a-zA-Z0-9_-]/g, '');
-                if (!safeId) continue;
-                var lastMod = today;
-                if (art.publishedAt && String(art.publishedAt).indexOf('T') !== -1) {
-                    lastMod = String(art.publishedAt).split('T')[0];
-                }
-                urlsXml +=
-                    '  <url>\n' +
-                    '    <loc>' + SITE_ORIGIN + '/share/' + safeId + '.html</loc>\n' +
-                    '    <lastmod>' + lastMod + '</lastmod>\n' +
-                    '    <changefreq>daily</changefreq>\n' +
-                    '    <priority>0.8</priority>\n' +
-                    '  </url>\n';
-            }
+    allArticles.forEach(art => {
+        if (!art.id) return;
+        const safeId = String(art.id).replace(/[^a-zA-Z0-9_-]/g, '');
+        const lastMod = (art.publishedAt || today).split('T')[0];
+        urlEntries.push(
+            `  <url>\n    <loc>https://somaliglobalnews.com/share/${safeId}.html</loc>\n    <lastmod>${lastMod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`
+        );
+    });
 
-            var sitemapContent =
-                '<?xml version="1.0" encoding="UTF-8"?>\n' +
-                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-                urlsXml +
-                '</urlset>\n';
+    const xmlContent = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urlEntries.join('\n')}\n</urlset>\n`;
+    const apiUrl = `https://api.github.com/repos/${repoPath}/contents/sitemap.xml`;
 
-            var getMapUrl = "https://api.github.com/repos/" + GH_OWNER + "/" + GH_REPO + "/contents/" + GH_SITEMAP_FILE + "?ref=" + GH_BRANCH;
-            var checkMapRes = await fetch(getMapUrl, {
-                headers: {
-                    'Authorization': authHeader,
-                    'Accept': 'application/vnd.github.v3+json'
-                }
-            });
+    let sha = null;
+    const getRes = await fetch(apiUrl, { headers: githubHeaders });
+    if (getRes.ok) {
+        const existing = await getRes.json();
+        sha = existing.sha;
+    }
 
-            var mapSha = null;
-            if (checkMapRes.ok) {
-                var mapData = await checkMapRes.json();
-                mapSha = mapData.sha;
-            }
+    const body = {
+        message: `Auto-update sitemap.xml (${today})`,
+        content: btoa(unescape(encodeURIComponent(xmlContent)))
+    };
+    if (sha) body.sha = sha;
 
-            var putMapBody = {
-                message: "chore(seo): update " + GH_SITEMAP_FILE + " with " + activeArticles.length + " dispatches",
-                content: safeBase64Encode(sitemapContent),
-                branch: GH_BRANCH
-            };
-            if (mapSha) putMapBody.sha = mapSha;
-
-            var putMapUrl = "https://api.github.com/repos/" + GH_OWNER + "/" + GH_REPO + "/contents/" + GH_SITEMAP_FILE;
-            await fetch(putMapUrl, {
-                method: 'PUT',
-                headers: {
-                    'Authorization': authHeader,
-                    'Accept': 'application/vnd.github.v3+json',
-                    'Content-Type': 'application/json'
-                },
-                body: JSON.stringify(putMapBody)
-            });
-        }
+    await fetch(apiUrl, {
+        method: 'PUT',
+        headers: githubHeaders,
+        body: JSON.stringify(body)
+    });
+}
 // Helper: Move articles past #30 into public/data/archive.json and auto-prune items older than 90 days
         async function appendToArchiveFile(overflowArticles, authHeader) {
             if (!overflowArticles || overflowArticles.length === 0) return;
