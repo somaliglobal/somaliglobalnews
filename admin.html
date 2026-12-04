@@ -486,26 +486,34 @@
         }
 
         // Helper: Keep sitemap.xml synced with homepage + all active share/<id>.html pages
-       async function updateSitemap(allArticles, githubHeaders, repoPath) {
+     async function updateSitemap(allArticles, githubHeaders, repoPath = 'somaliglobal/somaliglobalnews') {
     const today = new Date().toISOString().split('T')[0];
+    const requestHeaders = typeof githubHeaders === 'string'
+        ? { 'Authorization': githubHeaders, 'Accept': 'application/vnd.github+json' }
+        : { 'Accept': 'application/vnd.github+json', ...githubHeaders };
+
     const urlEntries = [
         `  <url>\n    <loc>https://somaliglobalnews.com/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>`
     ];
 
-    allArticles.forEach(art => {
-        if (!art.id) return;
+    (allArticles || []).forEach(art => {
+        if (!art || !art.id) return;
         const safeId = String(art.id).replace(/[^a-zA-Z0-9_-]/g, '');
         const lastMod = (art.publishedAt || today).split('T')[0];
         urlEntries.push(
-            `  <url>\n    <loc>https://somaliglobalnews.com/share/${safeId}.html</loc>\n    <lastmod>${lastMod}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`
+            `  <url>\n    <loc>https://somaliglobalnews.com/share/${safeId}.html</loc>\n    <lastmod>${lastMod}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`
         );
     });
 
     const xmlContent = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urlEntries.join('\n')}\n</urlset>\n`;
+    const encodedContent = btoa(unescape(encodeURIComponent(xmlContent)));
     const apiUrl = `https://api.github.com/repos/${repoPath}/contents/sitemap.xml`;
 
     let sha = null;
-    const getRes = await fetch(apiUrl, { headers: githubHeaders });
+    const getRes = await fetch(`${apiUrl}?t=${Date.now()}`, {
+        headers: requestHeaders,
+        cache: 'no-store'
+    });
     if (getRes.ok) {
         const existing = await getRes.json();
         sha = existing.sha;
@@ -513,15 +521,24 @@
 
     const body = {
         message: `Auto-update sitemap.xml (${today})`,
-        content: btoa(unescape(encodeURIComponent(xmlContent)))
+        content: encodedContent,
+        branch: 'main'
     };
     if (sha) body.sha = sha;
 
-    await fetch(apiUrl, {
+    const putRes = await fetch(apiUrl, {
         method: 'PUT',
-        headers: githubHeaders,
+        headers: {
+            ...requestHeaders,
+            'Content-Type': 'application/json'
+        },
         body: JSON.stringify(body)
     });
+
+    if (!putRes.ok) {
+        const err = await putRes.json().catch(() => ({}));
+        throw new Error(`sitemap.xml (${putRes.status}): ${err.message || putRes.statusText}`);
+    }
 }
 // Helper: Move articles past #30 into public/data/archive.json and auto-prune items older than 90 days
         async function appendToArchiveFile(overflowArticles, authHeader) {
