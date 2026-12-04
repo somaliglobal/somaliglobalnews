@@ -655,8 +655,7 @@
             if (shareArticleObj) {
                 await publishShareCard(shareArticleObj, authHeader).catch(function() {});
             }
-
-            await updateSitemapXml(activeArticles, authHeader).catch(function() {});
+              await updateSitemap(activeArticles, authHeader, 'somaliglobal/somaliglobalnews');
 
             if (overflowArticles.length > 0) {
                 await appendToArchiveFile(overflowArticles, authHeader);
