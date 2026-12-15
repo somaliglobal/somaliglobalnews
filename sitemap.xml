@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://somaliglobalnews.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://somaliglobalnews.com/share/manual-1797363237115.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://somaliglobalnews.com/share/manual-1797279639651.html</loc>
@@ -176,12 +182,6 @@
   </url>
   <url>
     <loc>https://somaliglobalnews.com/share/manual-1795914353098.html</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://somaliglobalnews.com/share/manual-1795913170341.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
