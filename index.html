@@ -410,8 +410,8 @@
                 : '';
 
             card.innerHTML =
-                '<div class="aspect-video w-full overflow-hidden bg-gray-100 relative">' +
-                    '<img src="' + img + '" referrerpolicy="no-referrer" alt="' + escapeHtml(title) + '" class="w-full h-full object-cover object-top transition duration-300 hover:scale-105" onerror="this.src=\'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80\'">' +
+                '<div class="h-48 w-full overflow-hidden bg-gray-100 relative">' +
+                    '<img src="' + img + '" referrerpolicy="no-referrer" alt="' + escapeHtml(title) + '" class="w-full h-full object-cover transition duration-300 hover:scale-105" onerror="this.src=\'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=80\'">' +
                     '<span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-black/75 text-white backdrop-blur-xs">' + escapeHtml(art.category || 'News') + '</span>' +
                     archiveTag +
                 '</div>' +
