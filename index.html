@@ -429,14 +429,19 @@
             return card;
         }
 
-        function renderArticles() {
+      function renderArticles() {
             var grid = document.getElementById('articles-grid');
             if (!grid) return;
             grid.innerHTML = '';
 
             var filtered = currentCategory === 'All'
                 ? articlesData
-                : articlesData.filter(function(a) { return a.category === currentCategory; });
+                : articlesData.filter(function(a) {
+                    if (currentCategory === 'East Africa') {
+                        return a.category === 'East Africa' || a.category === 'Horn of Africa';
+                    }
+                    return a.category === currentCategory;
+                });
 
             if (filtered.length === 0) {
                 grid.innerHTML = '<div class="col-span-full py-16 text-center text-sm text-gray-400">No dispatches available in this category.</div>';
