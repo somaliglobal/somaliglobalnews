@@ -564,7 +564,10 @@
 
             var bodyEl = document.getElementById('modal-body');
             bodyEl.innerHTML = content.split('\n\n').map(function(p) {
-                return '<p>' + escapeHtml(p) + '</p>';
+                var formatted = escapeHtml(p)
+                    .replace(/\*\*(.*?)\*\*/g, '<strong class="font-bold text-gray-900">$1</strong>')
+                    .replace(/\n/g, '<br>');
+                return '<p>' + formatted + '</p>';
             }).join('');
 
             document.getElementById('article-modal').classList.remove('hidden');
