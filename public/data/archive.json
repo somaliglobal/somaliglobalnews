@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-27T20:55:22.169Z",
+  "updatedAt": "2026-12-27T21:11:23.770Z",
   "articles": [
+    {
+      "id": "manual-1797012196049",
+      "isManual": true,
+      "title": "Repainted Relics and Empty Promises: Behind the Hype of Somali Airlines’ Delayed Relaunch",
+      "title_so": "Diyaarado Duug ah oo Rinjiga Loo Cusboonaysiiyay iyo Ballanqaadyo Faaruq ah: Xaqiiqada Ka Dambaysa Soo Celinta Somali Airlines",
+      "category": "Somalia",
+      "location": "somaliglobalnews.com:NewsDesk",
+      "date": "December 11, 2026",
+      "publishedAt": "2026-12-11T18:03:16.049Z",
+      "imageUrl": "public/data/images/Airline.jpeg",
+      "image": "public/data/images/Airline.jpeg",
+      "videoUrl": null,
+      "summary": "After repeated missed deadlines and broken pledges of modern Airbus jets, the Somali Civil Aviation Authority has cleared leased, aging second-hand aircraft—including a Dash 8-400 leased from Daallo Airlines and a repainted Boeing 737-400—for the revival of Somali Airlines, raising sharp questions over whether Mogadishu is rebuilding a real national carrier or staging a costly political photo-op.",
+      "summary_so": "Ka dib dhowr jeer oo dib u dhac ku yimid iyo ballanqaadyo beenoobay oo ku saabsanaa diyaarado casri ah oo Airbus ah, Hay’adda Duulista Rayidka (SCAA) ayaa ansixisay diyaarado kiro ah oo duug ah—oo ay ka mid yihiin Dash 8-400 laga kireystay Daallo Airlines iyo Boeing 737-400 la rinjiyeeyay—taasoo dhalisay su’aalo ku saabsan in la dhisayo shirkad qaran ama la samaynayo xayaysiis siyaasadeed.",
+      "content": "More than 35 years after civil war grounded Somali Airlines in 1991, restoring the flag carrier remains an emotional symbol of national recovery. Yet behind this week’s announcement that initial planes passed technical inspections lies a far less impressive reality: instead of the modern Airbus A320 jets promised in 2025, the fleet consists of leased, aging second-hand aircraft—including a Dash 8-400 turboprop leased from private carrier Daallo Airlines and an older Boeing 737-400 repainted in Johannesburg.\nPhoto-Ops While Basic Governance Crumbles\nNo flight schedules, lease terms, or ticket pricing structures have been shared with parliament or the public. Critics point out the contradiction of pouring scarce state funds into a subsidized prestige airline competing against private Somali operators while Baidoa burns in political warfare and millions face acute malnutrition. Reviving Somali Airlines requires transparent governance and modern fleet standards—not fresh paint on leased relics to buy political applause.",
+      "content_so": "In ka badan 35 sano tan iyo markii burburkii 1991 uu joojiyay duulimaadyadii Somali Airlines, soo celinta calanka diyaaradda qaranku waxay shacabka u lahayd qiimo weyn. Hase yeeshee, xaqiiqada ka dambaysa baaritaanka farsamo ee toddobaadkan la shaaciyay ayaa muujinaysa in halkii laga keeni lahaa diyaaradihii casriga ahaa ee Airbus A320 ee la ballanqaaday 2025, la soo kireystay diyaarado duug ah—sida Dash 8-400 laga soo kireystay shirkadda Daallo Airlines iyo Boeing 737-400 duug ah oo lagu soo rinjiyeeyay Johannesburg.\n\nSawir-qaadis Siyaasadeed Xilli Dalku Qalalaase Ku Jiro\nWeli shacabka iyo baarlamaanka midna looma soo bandhigin jadwalka duulimaadyada iyo heshiisyada maaliyadeed ee diyaaradahan. Dadka dhaliila maamulka ayaa tilmaamaya khaladka ku jira in hanti yar oo qaranku leeyahay lagu bixiyo shirkad tartan la gelaysa ganacsatada Soomaaliyeed, xilli Baydhabo ay ku gubanayso dagaal siyaasadeed, malaayiin carruur ahna ay macluul wajahayaan. Soo noolaynta Somali Airlines waxay u baahan tahay maamul hufan iyo diyaarado casri ah—ee ma aha rinji cusub oo la mariyo diyaarado duug ah si loogu raadiyo sacab siyaasadeed.",
+      "comments": []
+    },
     {
       "id": "manual-1797011657691",
       "isManual": true,
