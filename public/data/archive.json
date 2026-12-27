@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-26T22:44:45.693Z",
+  "updatedAt": "2026-12-27T20:55:22.169Z",
   "articles": [
+    {
+      "id": "manual-1797011657691",
+      "isManual": true,
+      "title": "Somali Military Helicopter Crashes Minutes After Leaving Baidoa, Killing 13 Including Airport Intelligence Chief",
+      "title_so": "Diyaarad Helikobtar ah oo Milatariga Soomaaliya Leeyihiin oo Ku Burburtay Duleedka Baydhabo, Kana Dishay 13 Qof oo Uu Ku Jiro Taliyihii Sirdoonka Garoonka",
+      "category": "Somalia",
+      "location": "somaliglobalnews.com:NewsDesk",
+      "date": "December 11, 2026",
+      "publishedAt": "2026-12-11T17:54:17.703Z",
+      "imageUrl": "public/data/images/helicopter.jpeg",
+      "image": "public/data/images/helicopter.jpeg",
+      "videoUrl": null,
+      "summary": "Thirteen people—including the intelligence chief of Baidoa Airport—were killed Friday afternoon when a Somali Armed Forces Bell 412 helicopter crashed roughly 30 kilometers east of Baidoa just ten minutes after takeoff, adding another deadly tragedy to a city already battered by days of internal political warfare.",
+      "summary_so": "Saddex iyo toban qof—oo uu ku jiro taliyihii sirdoonka ee garoonka diyaaradaha Baydhabo—ayaa ku geeriyooday galabnimadii Jimcaha ka dib markii diyaarad nooca qumaatiga u kaca ah (Bell 412) oo ay leeyihiin Ciidanka Xoogga Dalku ay ku dhacday meel qiyaastii 30 kiiloomitir dhanka bari ka xigta Baydhabo toban daqiiqo uun ka dib markii ay ka duushay garoonka.",
+      "content": "According to the Somali Civil Aviation Authority (SCAA), the military helicopter, bearing registration mark SAF-348, departed Baidoa Airport at 4:10 p.m. local time bound for Mogadishu. Within minutes of takeoff, the pilot contacted air traffic control to report an engine malfunction before communication was lost at 4:20 p.m. The aircraft went down roughly 30 kilometers east of Baidoa, killing all 13 personnel on board, including the intelligence chief for Baidoa Airport.\n\nQuestions Over Maintenance and Reckless Deployments\nThe crash strikes at a moment when Somalia’s military assets and flight crews are heavily stretched supporting Mogadishu’s bloody political confrontation in Baidoa rather than focusing on counterterrorism operations. Whether caused by mechanical failure, deferred maintenance, or operational strain, the loss of 13 lives underscores the mounting human and institutional toll of an overextended military apparatus—demanding a transparent investigation rather than routine official silence.",
+      "content_so": "Sida ay xaqiijisay Hay’adda Duulista Rayidka Soomaaliyeed (SCAA), diyaaradda milatari ee sumaddeedu tahay SAF-348 ayaa garoonka Baydhabo ka duushay saacadda maxalliga ah markay ahayd 4:10 galabnimo iyadoo ku sii jeedday Muqdisho. Daqiiqado yar ka dib markii ay hawada gashay, duuliyuhu wuxuu la soo xiriiray hagidda duulimaadka isagoo soo sheegay cilad ku timid matoorka ka hor inta aanu isgaarsiintu go’in 4:20 galabnimo. Diyaaradda ayaa ku burburtay meel 30 kiiloomitir bari ka xigta Baydhabo, halkaas oo ay ku dhinteen dhammaan 13-kii qof ee saarnaa, oo uu ku jiro taliyihii nabadsugidda ee garoonka Baydhabo.\n\nSu’aalo Ku Saabsan Dayactirka iyo Daabulidda Ciidanka\nShilkan ayaa ku soo beegmaya xilli awoodda duulimaad ee ciidanka qaranka si xad-dhaaf ah loogu adeegsanayo dagaalka siyaasadeed ee ka taagan Baydhabo halkii loo jihayn lahaa la-dagaallanka argagixisada. Ha ahaato cilad farsamo, dayactir la’aan, ama culays hawlgal, geerida 13-kan qof waxay muujinaysaa khasaaraha sii kordhaya ee gaaraya hay’adaha difaaca dalka—taasoo u baahan baaritaan hufan iyo isla-xisaabtan dhab ah.",
+      "comments": []
+    },
     {
       "id": "manual-1796948654640",
       "isManual": true,
