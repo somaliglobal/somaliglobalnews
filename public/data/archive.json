@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-29T22:06:20.403Z",
+  "updatedAt": "2026-12-30T19:10:54.129Z",
   "articles": [
+    {
+      "id": "manual-1797189407352",
+      "isManual": true,
+      "title": "Welcome Back: Somali Airlines Returns to the Skies With a Bright Future Carrying Our Beautiful Blue Flag",
+      "title_so": "Soo Dhawoow Mar Kale: Somali Airlines oo Dib Ugu Soo Laabatay Hawada Iyadoo Sidda Calankeenna Buluugga ah ee Quruxda Badan",
+      "category": "Somalia",
+      "location": "somaliglobalnews.com:NewsDesk",
+      "date": "December 13, 2026",
+      "publishedAt": "2026-12-13T19:16:47.353Z",
+      "imageUrl": "public/data/images/soonoqo.webp",
+      "image": "public/data/images/soonoqo.webp",
+      "videoUrl": null,
+      "summary": "After more than three decades of absence, Somali Airlines has officially returned to the skies in Mogadishu—bringing a wave of national pride, renewed global connectivity, and hope for a bright future as the iconic white star and beautiful blue flag once again soar above the Horn of Africa.",
+      "summary_so": "Ka dib in ka badan soddon sano oo ay maqnayd, shirkadda diyaaradaha qaranka ee Somali Airlines ayaa si rasmi ah ugu soo laabatay hawada Muqdisho—taasoo dhalisay dareen waddaniyadeed oo weyn, isku xir caalami ah, iyo rajo mustaqbal ifaya iyadoo calankeenna buluugga ah ee quruxda badan uu mar kale ka babanayo hawada Geeska Afrika.",
+      "content": "For 35 years, the sight of Somalia’s national flag carrier existed only in cherished memories and historic photographs. Today, that long wait came to an emotional and historic end as Somali Airlines aircraft touched down at Aden Adde International Airport in Mogadishu, marking the official return of the beloved \"White Star\" airline.\n\nA Symbol of Pride and a Bright Horizon Ahead\nSeeing the unmistakable blue tailfin and white five-pointed star gleaming on the runway is far more than a milestone for aviation—it is a powerful symbol of national rebirth and resilience. Beyond connecting Somali families across the diaspora with their homeland and opening new trade and travel corridors across East Africa and the Middle East, the return of Somali Airlines restores a vital piece of Somali identity in international airspace. With strong management, transparency, and sustained investment in safety and modern standards, today’s homecoming marks the beginning of a bright, soaring future for Somalia’s skies.",
+      "content_so": "Muddo 35 sano ah, muuqaalka diyaaradaha qaranka Soomaaliya wuxuu ku jiray oo keliya xusuusta dadka iyo sawirradii taariikhiga ahaa. Maanta, sugitaankaas dheer wuxuu ku soo dhammaaday farxad iyo taariikh cusub ka dib markii diyaaradaha Somali Airlines ay si rasmi ah uga soo degeen Garoonka Caalamiga ah ee Aadan Cadde ee magaalada Muqdisho.\n\nAstaan Sharaf Qaran iyo Mustaqbal Ifaya\nIn la arko calanka buluugga ah iyo xiddigta cad ee shanta gees leh oo mar kale ka dhex muuqata garoommada diyaaradaha ma aha oo keliya guul u soo hoyatay duulimaadyada—waa astaan muujinaysa soo kabashada iyo adkaysiga ummadda Soomaaliyeed. Marka laga soo tago inay isku xirayso qurba-joogta Soomaaliyeed iyo dalkooda hooyo, isla markaana ay furayso waddooyin cusub oo ganacsi iyo safar ah, soo laabashada Somali Airlines waxay soo celisay mid ka mid ah astaamihii ugu waaweynaa ee qarannimada Soomaaliya. Haddii lagu maamulo hufnaan, daahfurnaan, iyo tayo casri ah, soo laabashada maanta waxay albaabka u furaysaa mustaqbal qurux badan oo u soo hoyday duulimaadyada Soomaaliya.",
+      "comments": []
+    },
     {
       "id": "manual-1797188642421",
       "isManual": true,
